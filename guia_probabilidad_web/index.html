@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probabilidad y Estadística Proyecto2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <img src="img/logo.png" alt="Logo" class="logo">
+    <div class="titulo">
+        <h1>Probabilidad y Estadística – Proyecto 2</h1>
+        <h2>Alajo – Reinoso – Valencia</h2>
+    </div>
+</header>
+
+<div id="menu" class="card">
+    <button onclick="mostrar('tema1')">Experimento Aleatorio</button>
+    <button onclick="mostrar('tema2')">Probabilidad Simple</button>
+    <button onclick="mostrar('tema3')">Probabilidad Compuesta</button>
+    <button onclick="mostrar('tema4')">Variable Aleatoria</button>
+    <button onclick="mostrar('tema5')">Media, Mediana y Moda</button>
+    <button onclick="mostrar('tema6')">Combinaciones y Permutaciones</button>
+</div>
+
+<!-- TEMA 1 -->
+<div class="pagina card" id="tema1">
+    <h2>Experimento Aleatorio</h2>
+    <p>Un experimento aleatorio es aquel cuyo resultado no se puede predecir.</p>
+    <p><strong>Ejemplo:</strong> lanzar un dado</p>
+    <p>Espacio muestral = {1,2,3,4,5,6}</p>
+    <button onclick="volver()">Volver</button>
+</div>
+
+<!-- TEMA 2 -->
+<div class="pagina card" id="tema2">
+    <h2>Probabilidad Simple</h2>
+    <input type="number" id="fav" placeholder="Casos favorables">
+    <input type="number" id="pos" placeholder="Casos posibles">
+    <button onclick="probabilidad()">Calcular</button>
+    <p id="resProb"></p>
+    <button onclick="volver()">Volver</button>
+</div>
+
+<!-- TEMA 3 -->
+<div class="pagina card" id="tema3">
+    <h2>Probabilidad Compuesta</h2>
+    <p>Ocurre cuando se analizan dos o más eventos.</p>
+    <p><strong>Ejemplo:</strong> dos monedas → P(cara y cara) = 0.25</p>
+    <button onclick="volver()">Volver</button>
+</div>
+<div class="pagina card" id="tema4">
+    <h2>Variable Aleatoria</h2>
+
+    <p>
+        Una <strong>variable aleatoria</strong> es una función que asigna un valor numérico
+        a cada resultado de un experimento aleatorio.
+    </p>
+
+    <p><strong>Definición formal:</strong> X : E → ℝ</p>
+
+    <h3>Tipos</h3>
+    <ul style="text-align:left;">
+        <li><strong>Discreta:</strong> toma valores contables (ej. dado).</li>
+        <li><strong>Continua:</strong> toma infinitos valores en un intervalo (ej. tiempo).</li>
+    </ul>
+
+    <hr>
+
+    <h3>Ejercicio 1</h3>
+    <p>
+        Se lanza un dado una vez.  
+        La variable aleatoria X representa el número obtenido.
+    </p>
+
+    <select id="resp1">
+        <option value="">Seleccione una opción</option>
+        <option value="discreta">Discreta</option>
+        <option value="continua">Continua</option>
+    </select>
+
+    <button onclick="validarEj1()">Validar</button>
+    <p id="resEj1"></p>
+
+    <hr>
+
+    <h3>Ejercicio 2</h3>
+    <p>
+        Se mide el tiempo que tarda una persona en correr 100 metros.
+        La variable X representa el tiempo en segundos.
+    </p>
+
+    <select id="resp2">
+        <option value="">Seleccione una opción</option>
+        <option value="discreta">Discreta</option>
+        <option value="continua">Continua</option>
+    </select>
+
+    <button onclick="validarEj2()">Validar</button>
+    <p id="resEj2"></p>
+    <button onclick="volver()">Volver</button>
+</div>
+    <hr>
+<!-- TEMA 5 -->
+<div class="pagina card" id="tema5">
+    <h2>Media, Mediana y Moda</h2>
+    <input type="text" id="datos" placeholder="Ej: 2 4 6 8">
+    <button onclick="estadistica()">Calcular</button>
+    <p id="resEst"></p>
+    <button onclick="volver()">Volver</button>
+</div>
+
+<!-- TEMA 6 -->
+<div class="pagina card" id="tema6">
+    <h2>Combinaciones y Permutaciones</h2>
+    <input type="number" id="n" placeholder="n">
+    <input type="number" id="r" placeholder="r">
+    <button onclick="combinatoria()">Calcular</button>
+    <p id="resComb"></p>
+    <button onclick="volver()">Volver</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
